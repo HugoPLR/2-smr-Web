@@ -1,0 +1,31 @@
+* {
+box-sizing: border-box;
+margin: 0 auto;
+padding: 0 auto;
+}
+body {
+margin: 0 auto;
+max-width: 1100px;
+background-color: burlywood;
+padding: 10px;
+}
+h1 {
+  text-align: center;
+  color: darkgreen;
+}
+.subtitulo {
+  text-align: center;
+}
+.list {
+  color: darkgreen;
+}
+ ul li a {
+  color: darkgreen;
+}
+.tarjeta {
+margin-bottom: 20px;
+border: 2px solid darkgreen;
+padding: 10px;
+margin: 20px;
+background-color: white;
+}

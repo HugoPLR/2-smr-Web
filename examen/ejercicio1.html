@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Club Senderista Sierra Norte</title>
+  
+</head>
+<body>
+  <header>
+    <h1>Club Senderista Sierra Norte</h1>
+  
+    <!-- enlaces internos -->
+    <nav>
+      <ul>
+        <li><a href="#rutas">Rutas</a></li>
+        <li><a href="#calendario">Calendario</a></li>
+        <li><a href="#columnas">Inscripción</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   
+    <!-- Primera parte (listas) -->
+    <article id="rutas">
+      <h2>Próximas rutas</h2>
+      <img src="img/montana.svg" alt="Dibujo de una montaña" width="300"> <!-- "alt" significa que si no carga la imagen por cualquier motivo, sale ese texto por la imagen -->
+      <ol type="1">
+        <li>Ruta del Cares</li>
+      <ol style="List-style-type:circle;">
+        <li>Hora de salida: 8:00</li>
+        <li>Material: botas de montaña</li>
+      </ol>
+        <li>La Pedriza</li>
+        <li>Camino Schmind</li>
+      <p>Mas informacion sobre este deporte en <a href="https://es.wikipedia.org/wiki/Senderismo" target="_blank">wikipedia</a></p>
+    </article>
+
+    <!-- Segunda parte (Tabla) -->
+    <section id="calendario">
+      <h2>Calendario de salidas</h2>
+     
+    </section>
+    <!-- Formulario -->
+    <section id="columnas">
+      <h2>Inscripción</h2>
+       <form action="" method="get">
+        <fieldset>
+          <legend>Datos de inscripción</legend>
+          <p>
+            <label for="txtNombre">Nombre:</label>
+            <input type="text" id="txtNombre" name="txtNombre" required>
+          </p>
+          <p>
+            <label for="txtEmail">Correo electrónico:</label>
+            <input type="email" id="txtEmail" name="txtEmail" required>
+          </p>
+          <p>
+            <label for="sCiudad">Ruta elegida:</label>
+            <select id="sCiudad" name="sCiudad">
+              <option value="LP">La Pedriza</option>
+              <option value="RC" selected>Ruta del cares</option>
+              <option value="HU">Camino Schimid</option>
+            </select>
+          </p>
+          <p>
+            Nivel
+            <input type="radio" value="P">
+            <label for="visa">Principiante</label>
+            <input type="radio" value="I">
+            <label for="amex">Intermedio</label>
+            <input type="radio" value="E">
+            <label for="mastercard">Experto</label>
+          </p>
+          <p>
+            Material que necesitan 
+            <input type="checkbox" value="1">
+            <label for="cine">Bastones</label>
+            <input type="checkbox" value="1">
+            <label for="deporte">Frontal</label>
+          </p>
+          <p>
+            <label for="txtURL">Comentarios:</label>
+            <input size="50">
+          </p>
+          <p> 
+            <input type="checkbox" value="1" required>
+            <label for="cine">Acepto las condiciones</label>
+          </p>
+        </fieldset>
+        <p>
+      <input type="submit" value="Enviar">
+      <input type="reset" value="Borrar">
+    </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- pie de pagina -->
+  <footer>
+    <p>© 2026 Club Senderista Sierra Norte <a href="mailto:info@clubsenderista.es" target="_blank">info@clubsenderista.es</a></p>
+  </footer>
+</body>
+</html>

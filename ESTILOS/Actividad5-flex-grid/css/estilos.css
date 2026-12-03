@@ -1,0 +1,243 @@
+/* =========================================================
+   1. CONFIGURACIÓN GLOBAL Y RESET
+   ========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Incluye padding y border dentro del ancho/alto total */
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #0a192f;
+    color: #e6f1ff;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   2. CABECERA Y MENÚ DE NAVEGACIÓN
+   ========================================================= */
+header {
+    display: flex;
+    justify-content: space-between; /* Menú a la izquierda y título a la derecha */
+    align-items: center;            /* Centra verticalmente los elementos */
+    background-color: #020c1b;
+    border-bottom: 3px solid #64ffda;
+    padding: 20px 50px;
+}
+
+/* Lista horizontal sin viñetas */
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #e6f1ff;
+    font-weight: bold;
+}
+
+/* Cambio de color al pasar el ratón por los enlaces */
+header nav ul li a:hover {
+    color: #64ffda;
+}
+
+/* Estilo del logotipo CINEFLEX */
+header .logo h1 {
+    color: #64ffda;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+/* =========================================================
+   3. SECCIÓN 1 DEL MAIN: FORMULARIO Y TEXTO HERO
+   ========================================================= */
+.seccion1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background-color: #112240;
+    padding: 60px 10%;
+}
+
+/* Contenedor del formulario (Tarjeta blanca) */
+.formulario {
+    background-color: #ffffff;
+    color: #333333;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.formulario h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0a192f;
+    font-size: 1.4rem;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+/* Campos de texto y contraseña */
+.formulario input[type="email"], .formulario input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* Alineación del checkbox y su etiqueta */
+.terminos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.terminos label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+/* Botón de envío */
+.formulario button {
+    width: 100%;
+    background-color: #d63384;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.formulario button:hover {
+    background-color: #a82063;
+}
+
+/* Contenedor del texto promocional */
+.texto {
+    flex: 1;
+}
+
+.texto h2 {
+    font-size: 3rem;
+    color: #ccd6f6;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    font-size: 1.2rem;
+    color: #8892b0;
+}
+
+/* =========================================================
+   4. SECCIÓN 2 DEL MAIN: GALERÍA DE PELÍCULAS (2x2)
+   ========================================================= */
+.seccion-peliculas {
+    padding: 50px 10%;
+}
+
+/* Título de la sección con borde izquierdo turquesa */
+.seccion-peliculas h2 {
+    text-align: right;
+    margin-bottom: 40px;
+    border-left: 5px solid #64ffda;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    display: inline-block; /* Ajusta el borde izquierdo al bloque del título */
+}
+
+/* Cuadrícula de 2 columnas y 2 filas */
+.tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Estilo individual de cada tarjeta */
+.tarjeta {
+    background-color: #112240;
+    border: 1px solid #233554;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Efecto hover en la tarjeta */
+.tarjeta:hover {
+    border-color: #64ffda;
+    transform: scale(1.03); /* Efecto visual */
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 250px;
+}
+
+.tarjeta-info {
+    padding: 20px;
+}
+
+.tarjeta h3 {
+    margin-bottom: 5px;
+    color: #e6f1ff;
+}
+
+.tarjeta .genero {
+    font-size: 0.9rem;
+    color: #8892b0;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Botón Ver Trailer */
+.boton-trailer {
+    background-color: transparent;
+    color: #64ffda;
+    border: 1px solid #64ffda;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+}
+
+.boton-trailer:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+}
+
+/* =========================================================
+   5. FOOTER
+   ========================================================= */
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado vertical */
+    align-items: center;     /* Centrado horizontal */
+    gap: 8px;
+    background-color: #020c1b;
+    padding: 20px;
+    height: 80px;
+    margin-top: 50px;
+    color: #8892b0;
+}
+
+footer a {
+    color: #64ffda;
+    text-decoration: none;
+}
+
+footer a:hover {
+}
